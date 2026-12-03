@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixora — AI Text-to-Image Studio | Vision Forge</title>
+    <meta
+      name="description"
+      content="Pixora by Vision Forge: Transform written text descriptions into digital artwork with AI-powered styles and dimensions."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              slate: {
+                950: "#070b14",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500/30">
+    <div class="pixora-bg-glow" aria-hidden="true"></div>
+    <div id="root" class="relative z-10 min-h-screen flex flex-col"></div>
+
+    <script src="/static/vendor/react.min.js"></script>
+    <script src="/static/vendor/react-dom.min.js"></script>
+    <script src="/static/vendor/htm.min.js"></script>
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>
